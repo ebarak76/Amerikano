@@ -10419,6 +10419,1305 @@
           "mwfepmn5k2ue3",
           "mwfepmn538bgb"
         ]
+      },
+      {
+        "completed": true,
+        "createdAt": "2026-11-27T16:49:16.999Z",
+        "games": [
+          {
+            "completed": true,
+            "gameTypeId": 1,
+            "id": "mwz87p4x7sgui",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 51,
+                "totalPoints": 51
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 35,
+                "totalPoints": 35
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 20,
+                "totalPoints": 20
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 3,
+            "id": "mwz8h5rs2p3su",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 89,
+                "totalPoints": 89
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 34,
+                "totalPoints": 34
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 7,
+                "totalPoints": 7
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 2,
+            "id": "mwz8udlxvkuhq",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 76,
+                "totalPoints": 76
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 66,
+                "totalPoints": 66
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 19,
+                "totalPoints": 19
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 7,
+            "id": "mwz952noaz9nn",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 3,
+                "totalPoints": 3
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 114,
+                "totalPoints": 114
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 4,
+                "totalPoints": 4
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 5,
+            "id": "mwz9o51w0v89r",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 3,
+                "totalPoints": 3
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 6,
+                "totalPoints": 6
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 12,
+                "totalPoints": 12
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 4,
+            "id": "mwzafxdjj2n6l",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 38,
+                "totalPoints": 38
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 33,
+                "totalPoints": 33
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 9,
+                "totalPoints": 9
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 6,
+            "id": "mwzas5w4zgro4",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 23,
+                "totalPoints": 23
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 3,
+                "totalPoints": 3
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 63,
+                "totalPoints": 63
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 11,
+            "id": "mwzb7tcrwrly0",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 11,
+                "totalPoints": 11
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 10,
+            "id": "mwzc5klshp577",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 3,
+                "totalPoints": 3
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 55,
+                "totalPoints": 55
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 9,
+            "id": "mwzceh2ojdsm5",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 3,
+                "totalPoints": 3
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 110,
+                "totalPoints": 110
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 308,
+                "totalPoints": 308
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 8,
+            "id": "mwzctjljrv4z2",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 36,
+                "totalPoints": 36
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 4,
+                "totalPoints": 4
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 224,
+                "totalPoints": 224
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 12,
+            "id": "mwzd5xsc5tclk",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 70,
+                "totalPoints": 70
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 104,
+                "totalPoints": 104
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 154,
+                "totalPoints": 154
+              }
+            ]
+          }
+        ],
+        "id": "mwz7uu2vdr4cm",
+        "playerIds": [
+          "mwfepmn50o61z",
+          "mwfepmn5umg2c",
+          "mwfepmn5k2ue3",
+          "mwfepmn538bgb"
+        ]
+      },
+      {
+        "completed": true,
+        "createdAt": "2026-11-27T19:46:04.841Z",
+        "games": [
+          {
+            "completed": true,
+            "gameTypeId": 6,
+            "id": "mwzelmw4037zo",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 10,
+                "totalPoints": 10
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 2,
+            "id": "mwzeq0thlykwk",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 16,
+                "totalPoints": 16
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 6,
+                "totalPoints": 6
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 1,
+            "id": "mwzfbyhawjocr",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 22,
+                "totalPoints": 22
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 47,
+                "totalPoints": 47
+              },
+              {
+                "islerCount": 1,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -25
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 26,
+                "totalPoints": 26
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 7,
+            "id": "mwzfnsoqp10ay",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 35,
+                "totalPoints": 35
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 8,
+                "totalPoints": 8
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 94,
+                "totalPoints": 94
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 4,
+            "id": "mwzg0ug9y3kcn",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 100,
+                "totalPoints": 100
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 31,
+                "totalPoints": 31
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 70,
+                "totalPoints": 70
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 5,
+            "id": "mwzgasa5yot38",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 13,
+                "totalPoints": 13
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 10,
+                "totalPoints": 10
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 27,
+                "totalPoints": 27
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 3,
+            "id": "mwzgmgj539jz2",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 86,
+                "totalPoints": 86
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 10,
+                "totalPoints": 10
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 53,
+                "totalPoints": 53
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 11,
+            "id": "mwzh361d8jzlu",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 85,
+                "totalPoints": 85
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 250,
+                "totalPoints": 250
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 74,
+                "totalPoints": 74
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 8,
+            "id": "mwzhkye1rnb87",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 50,
+                "totalPoints": 50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 36,
+                "totalPoints": 36
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 73,
+                "totalPoints": 73
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 10,
+            "id": "mwzi3vdw0zwc2",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 5,
+                "totalPoints": 5
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 46,
+                "totalPoints": 46
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 133,
+                "totalPoints": 133
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 9,
+            "id": "mwzijccvud800",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 3,
+                "totalPoints": 3
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 7,
+                "totalPoints": 7
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 5,
+                "totalPoints": 5
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 12,
+            "id": "mwzjgo3fbnpn2",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 156,
+                "totalPoints": 156
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 46,
+                "totalPoints": 46
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 86,
+                "totalPoints": 86
+              }
+            ]
+          }
+        ],
+        "id": "mwze6755n2l6t",
+        "playerIds": [
+          "mwfepmn50o61z",
+          "mwfepmn5umg2c",
+          "mwfepmn5k2ue3",
+          "mwfepmn538bgb"
+        ]
+      },
+      {
+        "completed": true,
+        "createdAt": "2026-11-27T22:20:10.509Z",
+        "games": [
+          {
+            "completed": true,
+            "gameTypeId": 3,
+            "id": "mwzjvc7ekli77",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 1,
+            "id": "mwzkqt09u65wf",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 5,
+                "totalPoints": 5
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 9,
+            "id": "mwzkw7un84vtc",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 44,
+                "totalPoints": 44
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 112,
+                "totalPoints": 112
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 81,
+                "totalPoints": 81
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 2,
+            "id": "mwzl9rquncalx",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 10,
+                "totalPoints": 10
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 11,
+                "totalPoints": 11
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 6,
+                "totalPoints": 6
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 4,
+            "id": "mwzlu6iu1trby",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 12,
+                "totalPoints": 12
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 39,
+                "totalPoints": 39
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 6,
+                "totalPoints": 6
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 5,
+            "id": "mwzm7qe6jh1n3",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 5,
+                "totalPoints": 5
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 14,
+                "totalPoints": 14
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 6,
+            "id": "mwzmwj4cu5109",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 2,
+                "totalPoints": 2
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 14,
+                "totalPoints": 14
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 11,
+            "id": "mwznapatk4ecn",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 19,
+                "totalPoints": 19
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 7,
+                "totalPoints": 7
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 67,
+                "totalPoints": 67
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 7,
+            "id": "mwzntrkxuy2tr",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 32,
+                "totalPoints": 32
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 1,
+                "totalPoints": 1
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 9,
+                "totalPoints": 9
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 10,
+            "id": "mwzogi5ng5dhb",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 112,
+                "totalPoints": 112
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 87,
+                "totalPoints": 87
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 21,
+                "totalPoints": 21
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 8,
+            "id": "mwzp1idhdilfd",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 250,
+                "totalPoints": 250
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 106,
+                "totalPoints": 106
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 147,
+                "totalPoints": 147
+              }
+            ]
+          },
+          {
+            "completed": true,
+            "gameTypeId": 12,
+            "id": "mwzpdplqf1ye7",
+            "scores": [
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn50o61z",
+                "remainingPoints": 89,
+                "totalPoints": 89
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5umg2c",
+                "remainingPoints": 105,
+                "totalPoints": 105
+              },
+              {
+                "islerCount": 0,
+                "opened": false,
+                "playerId": "mwfepmn5k2ue3",
+                "remainingPoints": 125,
+                "totalPoints": 125
+              },
+              {
+                "islerCount": 0,
+                "opened": true,
+                "playerId": "mwfepmn538bgb",
+                "remainingPoints": 0,
+                "totalPoints": -50
+              }
+            ]
+          }
+        ],
+        "id": "mwzjod598lui5",
+        "playerIds": [
+          "mwfepmn50o61z",
+          "mwfepmn5umg2c",
+          "mwfepmn5k2ue3",
+          "mwfepmn538bgb"
+        ]
       }
     ],
     "name": "İlhan Mansız Sezonu",
