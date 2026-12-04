@@ -621,3 +621,69 @@ export function calculateGameTypeStats(seasons: Season[]): GameTypeStats {
 
   return { matchCount: sequences.length, slots, positions }
 }
+
+// ---------------------------------------------------------------------------
+// Rotasyon: 4'ten fazla oyuncusu olan sezonlarda her maçta kim dinlenir
+// ---------------------------------------------------------------------------
+
+export const SEATS_PER_MATCH = 4
+
+export interface RotationRow {
+  player: Player
+  played: number
+  byes: number
+  /** Son dinlendiği maçtan bu yana kaç maç oynandı (hiç dinlenmediyse toplam maç) */
+  sinceBye: number
+}
+
+export interface Rotation {
+  /** Her maçta dinlenen oyuncu sayısı (oyuncu sayısı - 4) */
+  restCount: number
+  rows: RotationRow[]
+  /** Bu maçta dinlenmesi önerilen oyuncu id'leri */
+  suggestedRestIds: string[]
+  /** En çok ve en az oynayan arasındaki fark */
+  spread: number
+}
+
+export function calculateRotation(season: Season): Rotation {
+  const restCount = Math.max(0, season.players.length - SEATS_PER_MATCH)
+  // Sırayı bozmamak için tamamlanmamış maçlar da sayılır: maç kurulduğu an
+  // oyuncuları belli olur ve rotasyonu ilerletir.
+  const matches = season.matches
+
+  const rows: RotationRow[] = season.players.map(player => {
+    let played = 0
+    let byes = 0
+    let lastByeAt = -1
+    matches.forEach((match, i) => {
+      if (match.playerIds.includes(player.id)) {
+        played++
+      } else {
+        byes++
+        lastByeAt = i
+      }
+    })
+    return {
+      player,
+      played,
+      byes,
+      sinceBye: lastByeAt === -1 ? matches.length : matches.length - 1 - lastByeAt,
+    }
+  })
+
+  // Sıradaki dinlenecek: en az dinlenmiş, eşitlikte en uzun süredir dinlenmeyen.
+  const order = [...rows].sort((a, b) => {
+    if (a.byes !== b.byes) return a.byes - b.byes
+    if (a.sinceBye !== b.sinceBye) return b.sinceBye - a.sinceBye
+    return 0
+  })
+
+  const played = rows.map(r => r.played)
+  return {
+    restCount,
+    rows: [...rows].sort((a, b) => b.played - a.played || a.byes - b.byes),
+    suggestedRestIds: order.slice(0, restCount).map(r => r.player.id),
+    spread: played.length ? Math.max(...played) - Math.min(...played) : 0,
+  }
+}

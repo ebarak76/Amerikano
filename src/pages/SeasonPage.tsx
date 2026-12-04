@@ -1,5 +1,6 @@
 import { useParams, Link } from 'react-router-dom'
 import type { Season } from '../types'
+import { calculateRotation } from '../utils'
 import Header from '../components/Header'
 import NotFound from '../components/NotFound'
 import Avatar from '../components/Avatar'
@@ -14,6 +15,11 @@ export default function SeasonPage({ getSeason }: Props) {
   const season = getSeason(seasonId!)
 
   if (!season) return <NotFound message="Sezon bulunamadı." />
+
+  // 4'ten fazla oyuncu varsa rotasyon işler; maç sayıları bir bakışta görünsün.
+  const rotation = calculateRotation(season)
+  const showPlayedCounts = rotation.restCount > 0
+  const playedById = new Map(rotation.rows.map(r => [r.player.id, r.played]))
 
   return (
     <div className="flex flex-col min-h-svh bg-navy-50">
@@ -82,6 +88,11 @@ export default function SeasonPage({ getSeason }: Props) {
               <span key={p.id} className="bg-navy-100 text-navy-700 pl-1.5 pr-3.5 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2">
                 <Avatar name={p.name} size="sm" />
                 {p.name}
+                {showPlayedCounts && (
+                  <span className="text-xs font-bold text-navy-400 tabular-nums">
+                    {playedById.get(p.id) ?? 0} maç
+                  </span>
+                )}
               </span>
             ))}
           </div>
