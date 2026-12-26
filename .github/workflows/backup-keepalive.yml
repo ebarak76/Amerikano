@@ -1,10 +1,17 @@
 name: Supabase yedek + keep-alive
 
 # Ne işe yarar:
-#  1) KEEP-ALIVE: 2 günde bir Supabase'i okur. Bu okuma projeyi "aktif"
-#     tutar, böylece ücretsiz plan onu hareketsizlikten uykuya alıp silemez.
+#  1) KEEP-ALIVE: Supabase'e hem OKUMA hem YAZMA yapar.
+#     Yalnızca okuyan eski sürüm 31 Ağustos'tan beri aksamadan çalıştı
+#     (60 çalışma, aralarındaki en uzun boşluk 2.42 gün) ama proje yine de
+#     20-21 Aralık 2026'da duraklatıldı. Okuma trafiğinin aktiflik olarak
+#     sayılmadığı değerlendirildiği için ayrı bir `keepalive` tablosuna
+#     yazma eklendi. Bu tablo maç verisinden tamamen bağımsızdır;
+#     seasons tablosuna hiçbir koşulda dokunulmaz.
 #  2) YEDEK: Çekilen tüm veriyi backups/seasons.json dosyasına yazıp repoya
 #     commit eder. Git geçmişi sayesinde her yedek sürümü saklanır.
+#  3) BİLDİRİM: İş başarısız olursa issue açar. Aralık 2026'daki duraklatma
+#     5 gün boyunca sessizce fark edilmemişti.
 #
 # Not: anon anahtar zaten istemciye açık gönderildiği için gizli değildir;
 # güvenlik sınırı Supabase RLS izinleridir.
@@ -16,6 +23,11 @@ on:
 
 permissions:
   contents: write
+  issues: write
+
+env:
+  SUPABASE_URL: https://digtvkprskpgiprzwptw.supabase.co
+  SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRpZ3R2a3Byc2twZ2lwcnp3cHR3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM3ODY3MTQsImV4cCI6MjA4OTM2MjcxNH0.CWUWdcCTUA9_cfC6mFAkglI5AG6zHJAuG_w9KpOdBh8
 
 jobs:
   backup:
@@ -25,9 +37,6 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Supabase'den veriyi çek ve doğrula
-        env:
-          SUPABASE_URL: https://digtvkprskpgiprzwptw.supabase.co
-          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRpZ3R2a3Byc2twZ2lwcnp3cHR3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM3ODY3MTQsImV4cCI6MjA4OTM2MjcxNH0.CWUWdcCTUA9_cfC6mFAkglI5AG6zHJAuG_w9KpOdBh8
         run: |
           mkdir -p backups
           curl -sS --fail \
@@ -51,6 +60,30 @@ jobs:
           PY
           rm -f backups/raw.json
 
+      # Veritabanina gercek bir YAZMA. Sadece `keepalive` tablosunun tek
+      # satirini gunceller; mac verisi bu adimdan etkilenmez.
+      - name: Keep-alive yazması (keepalive tablosu)
+        run: |
+          STAMP=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          CODE=$(curl -sS -o /tmp/ka.json -w '%{http_code}' \
+            -X POST "$SUPABASE_URL/rest/v1/keepalive" \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
+            -H "Content-Type: application/json" \
+            -H "Prefer: resolution=merge-duplicates,return=representation" \
+            -d "{\"id\":\"ping\",\"last_ping\":\"$STAMP\",\"source\":\"github-actions\"}")
+
+          if [ "$CODE" = "200" ] || [ "$CODE" = "201" ]; then
+            echo "Keep-alive yazmasi basarili ($STAMP)."
+            cat /tmp/ka.json
+          elif [ "$CODE" = "404" ]; then
+            echo "::warning title=keepalive tablosu yok::supabase-keepalive.sql dosyasini Supabase SQL Editor'de bir kez calistirin. Yedekleme etkilenmedi."
+          else
+            echo "::error title=Keep-alive yazmasi basarisiz::HTTP $CODE"
+            cat /tmp/ka.json
+            exit 1
+          fi
+
       - name: Değişiklik varsa commit et
         run: |
           git config user.name "github-actions[bot]"
@@ -62,3 +95,33 @@ jobs:
             git commit -m "Otomatik yedek: $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # Sessiz basarisizlik olmasin: sorun cikarsa issue acilir (ayni issue
+      # tekrar tekrar acilmaz, acik olan varsa ona yorum eklenir).
+      - name: Hata olursa bildir
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'Supabase yedek/keep-alive basarisiz'
+            const url = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`
+            const body = `Otomatik yedek ve keep-alive isi basarisiz oldu.\n\n`
+              + `Calisma: ${url}\nTarih: ${new Date().toISOString()}\n\n`
+              + `Olasi sebep: Supabase projesi duraklatilmis olabilir `
+              + `(\`Could not resolve host\` hatasi bunu gosterir). `
+              + `Supabase panelinden projeyi tekrar aktif edin.`
+            const open = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo,
+              state: 'open', labels: 'keep-alive',
+            })
+            if (open.data.length > 0) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: open.data[0].number, body,
+              })
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner, repo: context.repo.repo,
+                title, body, labels: ['keep-alive'],
+              })
+            }
